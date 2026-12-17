@@ -9,8 +9,7 @@ Follow the rules below whenever you read, create or edit content here.
 
 ## 1. Repository layout
 
-- The **repository root `README.md`** is the project overview and index of all
-  epics and deliverables. Keep it up to date.
+- The **repository root `README.md`** is the project overview and the operational todo list.
 - Every **top-level directory** other than `deliverables/` is an *epic* named
   `XX-<title>`, where `XX` is a zero-padded order number (`01`, `02`, ...
   `10`, `11`, ...). Epics are numbered in the root scope.
